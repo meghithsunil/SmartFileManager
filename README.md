@@ -1,6 +1,6 @@
 
 
-\# SmartFileManager
+SmartFileManager
 
 
 
@@ -8,7 +8,7 @@ A Python-based desktop application designed to simplify file management through 
 
 
 
-\## Overview
+Overview
 
 
 
@@ -16,37 +16,35 @@ SmartFileManager helps users organize files into structured folders based on the
 
 
 
-\## Features
+Features
 
 
 
-\- Automatic file organization
+- Automatic file organization
 
-\- Extension-based file categorization
+- Extension-based file categorization
 
-\- Customizable file categories
+- Customizable file categories
 
-\- Search and sorting
+- Search and sorting
 
-\- Undo file organization operations
-
-
-
-\## Technology Stack
+- Undo file organization operations
 
 
-
-\- Python
-
-\- Tkinter
-
-\- JSON
-
-\- OS and File System Operations
+Technology Stack
 
 
 
-\## Project Structure
+- Python
+
+- Tkinter
+
+- JSON
+
+- OS and File System Operations
+
+
+Project Structure
 
 
 
@@ -69,12 +67,11 @@ SmartFileManager/
 ```
 
 
-
-\## Installation
-
+Installation
 
 
-1\. Clone the repository:
+
+1. Clone the repository:
 
 
 
@@ -86,7 +83,7 @@ git clone https://github.com/meghithsunil/SmartFileManager.git
 
 
 
-2\. Navigate to the project directory:
+2. Navigate to the project directory:
 
 
 
@@ -98,7 +95,7 @@ cd SmartFileManager
 
 
 
-3\. Run the application:
+3. Run the application:
 
 
 
@@ -110,7 +107,7 @@ python main.py
 
 
 
-\## Configuration
+Configuration
 
 
 
@@ -118,26 +115,25 @@ File categories and supported extensions are maintained in `config.json`.
 
 
 
-\## Future Enhancements
+Future Enhancements
 
 
 
-\- Advanced file analytics
+- Advanced file analytics
 
-\- Duplicate file detection
+- Duplicate file detection
 
-\- Improved user interface
+- Improved user interface
 
-\- Additional file categorization options
-
-
-
-\## Author
+- Additional file categorization options
 
 
 
-\*\*Meghith Sunil\*\*
+Author
 
+
+
+Meghith Sunil T
 
 
 GitHub: https://github.com/meghithsunil
